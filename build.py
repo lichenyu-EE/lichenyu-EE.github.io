@@ -56,8 +56,7 @@ pages["research.html"] = "<h1>Research Experience</h1>" + "".join([
 
 pages["publications.html"] = """<h1>Publications</h1><h2>Journal</h2>
 <p>“MagNet Challenge for Data-Driven Power Magnetics Modeling,” <em>IEEE Open Journal of Power Electronics</em>, 2024.
-<a href="https://ieeexplore.ieee.org/document/10699398">[Link]</a></p>
-<p class="sub">Team contributor, IEEE MagNet Challenge; results included in a paper led by Prof. Minjie Chen.</p>"""
+<a href="https://ieeexplore.ieee.org/document/10699398">[Link]</a></p>"""
 
 pages["education.html"] = "".join([
     "<h1>Education</h1>",
