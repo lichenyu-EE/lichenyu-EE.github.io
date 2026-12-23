@@ -101,13 +101,13 @@ pages["llc.html"] = (BACK + f"<h1>{LLC}</h1><ul>" + "".join(f"<li>{t}</li>" for 
 pages["class-d.html"] = (BACK + f"<h1>{CLASSD}</h1>"
     f'<p><a href="https://www.youtube.com/watch?v=Tz0DLULSJ_E">Video</a> · {IFEC} 2024</p>'
     + "<h2>Circuit Gallery (digital version)</h2>"
-    + figs("class-d", [(1, "Bridge-tied-load module structure"), (2, "135 W bridge-tied-load module"), (3, ""),
+    + figs("class-d", [(2, "135 W bridge-tied-load module"), 
                        (4, "FPGA control board"), (5, "405 W power stage"), (6, "Audio processing circuit"),
                        (7, "Microcontroller panel circuit")])
     + "<h2>Circuit Gallery (analog version)</h2>"
-    + figs("class-d", [(8, "405 W power stage"), (9, "48 V to ±36 V module"), (10, "Analog audio processing structure"),
-                       (11, "Bandpass filter"), (12, "Audio processing circuit"), (13, "Digital version"), (14, "Analog version")])
-    + "<h2>Final Competition at UT Austin</h2>" + figs("class-d", [(i, "") for i in range(15, 22)]))
+    + figs("class-d", [(8, "405 W power stage"), (9, "48 V to ±36 V module"), 
+                       (13, "Digital version"), (14, "Analog version")])
+    + "<h2>Final Competition at UT Austin</h2>" + figs("class-d", [(i, "") for i in (15, 17, 18, 20)]))
 
 pages["core-loss.html"] = (BACK + f"<h1>{CORE}</h1>"
     '<p><a href="https://drive.google.com/file/d/1ff1rMboUlhCCMiGYKHPicsbRdlIGfAzt/view">NTUT MagNet report (PDF)</a></p>'
