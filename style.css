@@ -89,3 +89,6 @@ body, h1, h2, h3, .lab p { font-family:"Palatino Linotype",Palatino,"Book Antiqu
 .lab { margin:64px 0 16px; padding:12px 16px; background:#eef6f8; border:0; border-left:5px solid var(--link); border-radius:0 8px 8px 0; }
 h1 + .lab { margin-top:20px; }
 .lab h2 { font-size:1.15rem; font-weight:700; }
+/* UT Austin block in light orange (the first block on Research) */
+h1 + .lab { background:#fdf1e7; border-left-color:#e08a45; }
+h1 + .lab + .ongoing .tag { background:#fdf1e7; color:#a85312; }
