@@ -51,7 +51,7 @@ advised by <a href="https://ee.ntut.edu.tw/p/404-1013-128620.php?Lang=en">Prof. 
 <li>Active power buffering</li>
 <li>Control and fast transient response</li>
 <li>Power management integrated circuits (PMICs)</li>
-<li>Switched-capacitor-based converter design </li>
+<li>Switched-capacitor-based converter </li>
 </ul>
 </div>"""
 
@@ -76,7 +76,7 @@ pages["publications.html"] = """<h1>Publications</h1><h2>Journal</h2>
 
 def school(logo, degree, name, when):
     return (f'<div class="school"><img src="img/{logo}" alt="{name} logo"><div>'
-            f'<p class="degree"><b>{name}</b>, <i>{degree}</i></p><p class="sub">{when}</p></div></div>')
+            f'<p class="degree"><b>{name}</b> <span class="dates">{when}</span></p><p class="degree"><i>{degree}</i></p></div></div>')
 
 def honors(rows):
     return '<ul class="honors">' + "".join(
