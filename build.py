@@ -110,7 +110,6 @@ for name, body in pages.items():
     title = dict(NAV)[name]
     cur = ' aria-current="page"'
     nav = "".join(f'<a href="{h}"{cur if h == name else ""}>{t}</a>' for h, t in NAV)
-    links = "".join(f'<a href="{u}">{ICONS[t]}<span>{t}</span></a>' for t, u in LINKS)
     Path(name).write_text(f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -125,7 +124,6 @@ for name, body in pages.items():
 <main>
 {body}
 </main>
-<footer>{"" if name == "index.html" else chr(60) + "p class=links>" + links + "</p>"}<p>© Li-Chen Yu</p></footer>
 </body>
 </html>
 """, encoding="utf-8")
