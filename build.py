@@ -60,8 +60,8 @@ pages["publications.html"] = """<h1>Publications</h1><h2>Journal</h2>
 
 pages["education.html"] = "".join([
     "<h1>Education</h1>",
-    entry("2026 – 2031", "Ph.D., Electrical and Computer Engineering", "The University of Texas at Austin (expected 2031)"),
-    entry("2021 – 2025", "B.S., Electrical Engineering", "National Taipei University of Technology"),
+    entry("2026 – 2031", "Ph.D. Electrical and Computer Engineering", "The University of Texas at Austin (expected 2031)"),
+    entry("2021 – 2025", "B.S. Electrical Engineering", "National Taipei University of Technology"),
     "<h2>Honors</h2>",
     entry("", "Cockrell School of Engineering Multi-Year Fellowship", "UT Austin"),
     entry("2025", "Student Project Demonstration", "IEEE Energy Conversion Congress and Exposition (ECCE)"),
