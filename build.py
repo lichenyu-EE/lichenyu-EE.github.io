@@ -55,20 +55,60 @@ advised by <a href="https://ee.ntut.edu.tw/p/404-1013-128620.php?Lang=en">Prof. 
 </ul>
 </div>"""
 
-pages["research.html"] = "<h1>Research Experience</h1>" + "".join([
-    entry("2026 – Present", "Power delivery for data centers", "UT Austin",
-          ["12 V-to-1 V point-of-load converter design", "Active power buffering design"]),
-    entry("2023 – 2026", "2 kW 1 MHz 48–6 V 333 A LLC resonant converter for data center applications",
-          'ECIE Lab, Taipei Tech · <a href="https://www.ieee-ecce.org/2025/student-project-demonstrations/">IEEE ECCE 2025</a> student project demonstration, Philadelphia',
-          ["Led converter design: ZVS modeling, loss analysis and planar magnetics layout",
-           "Industry project supported by Monolithic Power Systems"]),
-    entry("2024", "Stereo switch-mode 405 W class-D power amplifier",
-          '<a href="https://energychallenge.weebly.com/ifec-2024.html">IEEE International Future Energy Challenge 2024</a>, UT Austin',
-          ["135 W bridge-tied-load stage on a 6-layer PCB with 95% peak efficiency", "3rd place at the international final"]),
-    entry("2023", "Core-loss prediction using machine learning",
-          '<a href="https://www.princeton.edu/~minjie/magnet.html">IEEE PELS–Google–Tesla–Princeton MagNet Challenge</a>',
-          ["Neural-network core-loss model with Optuna tuning and transfer learning for limited data"]),
+LLC_INTRO = ['A high-efficiency, high power density 48\u202fV-to-6\u202fV 2\u202fkW 333A LLC resonant isolated converter is proposed for next-generation data center applications, where extreme current delivery and tight voltage regulation are essential.', 'The converter addresses key challenges—including a high step-down ratio, high output current, and high power density requirements—by employing Gallium Nitride (GaN) devices to reduce switching losses and enable high-frequency operation. An advanced quarter-turn planar transformer design, modeled using Ansys Maxwell, is implemented to minimize both copper and core losses while increasing current-handling capability. In addition, careful component selection and novel PCB winding design was proposed.']
+
+def group(role, when):
+    return f'<div class="role"><i>{role}</i><span>{when}</span></div>'
+
+def project(title, venue="", page=None):
+    tail = f' <a href="{page}">[Link]</a>' if page else ""
+    sub = f'<p class="sub">{venue}</p>' if venue else ""
+    return f'<div class="project"><h3>{title}{tail}</h3>{sub}</div>'
+
+ECCE = '<a href="https://www.ieee-ecce.org/2025/student-project-demonstrations/">ECCE</a>'
+IFEC = '<a href="https://energychallenge.weebly.com/ifec-2024.html">IFEC</a>'
+MAGNET = '<a href="https://www.princeton.edu/~minjie/magnet.html">MagNet Challenge</a>'
+LLC = "2 kW 1 MHz 48-6 V 333 A LLC Resonant Converter for Data Center Application"
+CLASSD = "Stereo Switch-Mode 405 W Class-D Power Amplifier"
+CORE = "Core Loss Prediction Technique Using Machine Learning to Improve Accuracy"
+
+pages["research.html"] = "<h1>Selected Research</h1>" + "".join([
+    group("Graduate Research Assistant – Zhu Power Electronics Research Group @ UT Austin", "Aug 2026 – Present"),
+    project("Active Power Buffer for AI Data Center"),
+    project("V² Constant-On-Time Control for Series-Capacitor Buck Converters"),
+    group("Undergraduate Research Assistant – Energy Conversion and Intelligent Electronics (ECIE) Lab", "Apr 2023 – June 2026"),
+    project(LLC, f"2025 IEEE Energy Conversion Congress and Exposition ({ECCE}), student project demonstration, Philadelphia", "llc.html"),
+    project(CLASSD, f"2024 IEEE International Future Energy Challenge ({IFEC}), University of Texas at Austin", "class-d.html"),
+    project(CORE, f"2023 IEEE PELS – Google – Tesla – Princeton {MAGNET}", "core-loss.html"),
 ])
+
+# Project pages (ported from the old Google Sites)
+def figs(prefix, items):
+    return '<div class="figs">' + "".join(
+        f'<figure><a href="img/{prefix}{i}.jpg"><img src="img/{prefix}{i}.jpg" alt="{c or prefix}" loading="lazy"></a>'
+        + (f"<figcaption>{c}</figcaption>" if c else "") + "</figure>" for i, c in items) + "</div>"
+
+BACK = '<p><a href="research.html">← Research</a></p>'
+pages["llc.html"] = (BACK + f"<h1>{LLC}</h1><ul>" + "".join(f"<li>{t}</li>" for t in LLC_INTRO) + "</ul>"
+    + figs("llc", [(1, "Circuit topology"), (2, "Simulation waveform"), (3, "2 kW LLC module (front)"),
+                   (4, "2 kW LLC module (back)"), (5, "2 kW LLC module (front)"), (6, "2 kW LLC module (side)")])
+    + "<h2>ECCE Student Project Demo, Philadelphia, PA</h2>" + figs("llc", [(i, "") for i in range(7, 10)])
+    + "<h2>Princeton Tour</h2>" + figs("llc", [(i, "") for i in range(10, 16)]))
+
+pages["class-d.html"] = (BACK + f"<h1>{CLASSD}</h1>"
+    f'<p><a href="https://www.youtube.com/watch?v=Tz0DLULSJ_E">Video</a> · {IFEC} 2024</p>'
+    + "<h2>Circuit Gallery (digital version)</h2>"
+    + figs("class-d", [(1, "Bridge-tied-load module structure"), (2, "135 W bridge-tied-load module"), (3, ""),
+                       (4, "FPGA control board"), (5, "405 W power stage"), (6, "Audio processing circuit"),
+                       (7, "Microcontroller panel circuit")])
+    + "<h2>Circuit Gallery (analog version)</h2>"
+    + figs("class-d", [(8, "405 W power stage"), (9, "48 V to ±36 V module"), (10, "Analog audio processing structure"),
+                       (11, "Bandpass filter"), (12, "Audio processing circuit"), (13, "Digital version"), (14, "Analog version")])
+    + "<h2>Final Competition at UT Austin</h2>" + figs("class-d", [(i, "") for i in range(15, 22)]))
+
+pages["core-loss.html"] = (BACK + f"<h1>{CORE}</h1>"
+    '<p><a href="https://drive.google.com/file/d/1ff1rMboUlhCCMiGYKHPicsbRdlIGfAzt/view">NTUT MagNet report (PDF)</a></p>'
+    + figs("core-loss", [(1, ""), (2, "")]))
 
 pages["publications.html"] = """<h1>Publications</h1><h2>Journal</h2>
 <p class="pub">“MagNet Challenge for Data-Driven Power Magnetics Modeling,” <em>IEEE Open Journal of Power Electronics</em>, 2024.
@@ -107,9 +147,10 @@ pages["activities.html"] = ("<h1>Activities</h1><h2>Volunteer</h2>"
     + gallery([1, 2, 4], "IFEC 2025"))
 
 for name, body in pages.items():
-    title = dict(NAV)[name]
+    title = dict(NAV).get(name) or body.split("<h1>")[1].split("</h1>")[0]
+    section = name if name in dict(NAV) else "research.html"
     cur = ' aria-current="page"'
-    nav = "".join(f'<a href="{h}"{cur if h == name else ""}>{t}</a>' for h, t in NAV)
+    nav = "".join(f'<a href="{h}"{cur if h == section else ""}>{t}</a>' for h, t in NAV)
     Path(name).write_text(f"""<!DOCTYPE html>
 <html lang="en">
 <head>
