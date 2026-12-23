@@ -66,3 +66,5 @@ main { padding-bottom:48px; }
 .thumb img.contain { object-fit:contain; }
 .thumb img.cover { object-fit:cover; }
 @media (max-width:600px) { .card { grid-template-columns:1fr; } .lab { flex-direction:column; align-items:flex-start; gap:4px; } }
+.links-line { margin:6px 0 0; font-size:14px; }
+.links-line a { margin-right:10px; }

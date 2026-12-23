@@ -145,8 +145,10 @@ def gallery(nums, alt):
         f'<a href="img/activities{i}.jpg"><img src="img/activities{i}.jpg" alt="{alt}" loading="lazy"></a>' for i in nums) + "</div>"
 
 pages["activities.html"] = ("<h1>Activities</h1><h2>Volunteer</h2>"
-    '<p><a href="https://energychallenge.weebly.com/ifec-2025.html">2025 IEEE International Future Energy Challenge (IFEC)</a>, Taiwan. '
-    'Team from KU Leuven, Belgium. <a href="https://www.youtube.com/watch?v=5abdtSbI_Eg&t=49s">Video</a></p>'
+    '<p class="degree"><b>IEEE International Future Energy Challenge (IFEC) 2025</b> <span class="dates">Taiwan</span></p>'
+    '<p class="degree"><i>Team from KU Leuven, Belgium</i></p>'
+    '<p class="links-line"><a href="https://energychallenge.weebly.com/ifec-2025.html">[Website]</a> '
+    '<a href="https://www.youtube.com/watch?v=5abdtSbI_Eg&t=49s">[Video]</a></p>'
     + gallery([1, 2, 4], "IFEC 2025"))
 
 for name, body in pages.items():
