@@ -72,7 +72,7 @@ def ongoing(*titles):
 ECCE = '<a href="https://www.ieee-ecce.org/2025/student-project-demonstrations/">ECCE</a>'
 IFEC = '<a href="https://energychallenge.weebly.com/ifec-2024.html">IFEC</a>'
 MAGNET = '<a href="https://www.princeton.edu/~minjie/magnet.html">MagNet Challenge</a>'
-LLC = "2 kW 1 MHz 48-6 V 333 A LLC Resonant Converter for Data Center Application"
+LLC = "2 kW 1 MHz 48-6 V 333 A LLC Resonant Converter for Data Centers"
 CLASSD = "Stereo Switch-Mode 405 W Class-D Power Amplifier"
 CORE = "Core Loss Prediction Technique Using Machine Learning"
 
