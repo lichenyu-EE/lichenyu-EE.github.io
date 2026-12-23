@@ -71,7 +71,7 @@ main { padding-bottom:48px; }
 /* one heading scale: page titles and section headings match; the name on the home page stays larger */
 h1, h2 { font-size:1.4rem; margin:36px 0 14px; padding-bottom:6px; border-bottom:1px solid var(--line); line-height:1.3; }
 h1 + h2 { font-size:1.1rem; margin-top:0; border-bottom:0; padding-bottom:0; color:var(--muted); }
-h1:has(+ .lead) { font-size:1.9rem; margin-bottom:6px; padding-bottom:0; border-bottom:0; }
+h1:has(+ .lead) { font-size:1.65rem; margin-bottom:6px; padding-bottom:0; border-bottom:0; }
 h1:has(+ .lab) { border-bottom:0; margin-bottom:0; }
 h1 + .lab { margin-top:16px; }
 .lab h2 { font-size:1.15rem; margin:0; padding:0; border:0; }
