@@ -1,15 +1,15 @@
 :root { --bg:#ffffff; --ink:#494e52; --muted:#7a8288; --link:#3d8fa8; --line:#e8eaeb; color-scheme:light; }
 * { box-sizing:border-box; }
-body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif; }
+body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif; }
 header { border-bottom:1px solid var(--line); }
-nav, main, footer { max-width:900px; margin:0 auto; padding:0 20px; }
+nav, main, footer { max-width:760px; margin:0 auto; padding:0 20px; }
 nav { display:flex; flex-wrap:wrap; justify-content:flex-end; align-items:center; gap:4px 22px; padding-top:14px; padding-bottom:14px; }
 nav a { color:var(--ink); text-decoration:none; font-size:15px; }
 nav a[aria-current] { color:var(--link); font-weight:600; }
 a { color:var(--link); text-underline-offset:2px; }
 h1,h2 { font-family:Georgia,"Times New Roman",serif; font-weight:400; }
-h1 { font-size:2.45rem; margin:40px 0 6px; line-height:1.2; }
-h2 { font-size:1.5rem; margin:36px 0 12px; border-bottom:1px solid var(--line); padding-bottom:6px; }
+h1 { font-size:1.9rem; margin:40px 0 6px; line-height:1.2; }
+h2 { font-size:1.25rem; margin:36px 0 12px; border-bottom:1px solid var(--line); padding-bottom:6px; }
 h3 { font-size:1.02rem; margin:0; }
 .lead { color:var(--muted); margin:0 0 28px; }
 figure { float:right; width:220px; margin:4px 0 16px 28px; text-align:center; }
@@ -22,11 +22,11 @@ figcaption { font-size:13px; color:var(--muted); margin-top:6px; overflow-wrap:a
 ul { margin:6px 0 0; padding-left:20px; }
 footer { margin-top:56px; padding-top:18px; padding-bottom:30px; border-top:1px solid var(--line); color:var(--muted); font-size:14px; }
 @media (max-width:600px) {
-  h1 { font-size:2rem; }
+  h1 { font-size:1.6rem; }
   figure { float:none; margin:0 auto 20px; }
   .entry { grid-template-columns:1fr; gap:2px; }
 }
-figure.wide { width:380px; }
+figure.wide { width:260px; }
 figure.wide img { aspect-ratio:4/3; }
 .gallery { display:grid; grid-template-columns:repeat(auto-fill,minmax(180px,1fr)); gap:10px; margin:14px 0; }
 .gallery img { width:100%; aspect-ratio:4/3; object-fit:cover; border-radius:6px; display:block; }
@@ -41,7 +41,7 @@ figure.wide img { aspect-ratio:4/3; }
 .profile a:hover { color:var(--link); }
 .profile svg { width:16px; height:16px; flex:none; }
 .school { display:flex; align-items:center; gap:14px; margin:14px 0; }
-.school img { width:32px; height:32px; object-fit:contain; flex:none; background:#fff; border-radius:6px; padding:2px; }
+.school img { width:24px; height:24px; object-fit:contain; flex:none; background:#fff; border-radius:6px; padding:2px; }
 .honors { list-style:none; padding:0; margin:0; }
 .honors li { display:grid; grid-template-columns:48px 1fr; gap:12px; margin:6px 0; line-height:1.5; }
 .about h2 { overflow:hidden; }
