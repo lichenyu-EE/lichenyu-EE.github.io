@@ -94,7 +94,7 @@ def figs(prefix, items):
 BACK = '<p><a href="research.html">← Research</a></p>'
 pages["llc.html"] = (BACK + f"<h1>{LLC}</h1><ul>" + "".join(f"<li>{t}</li>" for t in LLC_INTRO) + "</ul>"
     + figs("llc", [(3, "2 kW LLC module (front)"),
-                   (4, "2 kW LLC module (back)"), (5, "2 kW LLC module (front)"), (6, "2 kW LLC module (side)")])
+                   (5, "2 kW LLC module (front)"), (6, "2 kW LLC module (side)")])
     + "<h2>ECCE Student Project Demo, Philadelphia, PA</h2>" + figs("llc", [(i, "") for i in range(7, 10)])
     + "<h2>Princeton Tour</h2>" + figs("llc", [(i, "") for i in range(10, 16)]))
 
