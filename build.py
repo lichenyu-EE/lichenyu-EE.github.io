@@ -57,13 +57,17 @@ advised by <a href="https://ee.ntut.edu.tw/p/404-1013-128620.php?Lang=en">Prof. 
 
 LLC_INTRO = ['A high-efficiency, high power density 48\u202fV-to-6\u202fV 2\u202fkW 333A LLC resonant isolated converter is proposed for next-generation data center applications, where extreme current delivery and tight voltage regulation are essential.', 'The converter addresses key challenges—including a high step-down ratio, high output current, and high power density requirements—by employing Gallium Nitride (GaN) devices to reduce switching losses and enable high-frequency operation. An advanced quarter-turn planar transformer design, modeled using Ansys Maxwell, is implemented to minimize both copper and core losses while increasing current-handling capability. In addition, careful component selection and novel PCB winding design was proposed.']
 
-def group(role, when):
-    return f'<div class="role"><i>{role}</i><span>{when}</span></div>'
+def lab(name, role, when):
+    return (f'<div class="lab"><div><h2>{name}</h2><p class="sub">{role}</p></div>'
+            f'<span class="when">{when}</span></div>')
 
-def project(title, venue="", page=None):
-    tail = f' <a href="{page}">[Link]</a>' if page else ""
-    sub = f'<p class="sub">{venue}</p>' if venue else ""
-    return f'<div class="project"><h3>{title}{tail}</h3>{sub}</div>'
+def card(title, venue, page, img, fit="contain"):
+    return (f'<article class="card"><a class="thumb" href="{page}"><img class="{fit}" src="img/{img}" alt="{title}" loading="lazy"></a>'
+            f'<div><h3>{title}</h3><p class="sub">{venue}</p><p class="more"><a href="{page}">[Link]</a></p></div></article>')
+
+def ongoing(*titles):
+    return '<div class="ongoing">' + "".join(
+        f'<article><span class="tag">Ongoing</span><h3>{t}</h3></article>' for t in titles) + "</div>"
 
 ECCE = '<a href="https://www.ieee-ecce.org/2025/student-project-demonstrations/">ECCE</a>'
 IFEC = '<a href="https://energychallenge.weebly.com/ifec-2024.html">IFEC</a>'
@@ -72,14 +76,13 @@ LLC = "2 kW 1 MHz 48-6 V 333 A LLC Resonant Converter for Data Center Applicatio
 CLASSD = "Stereo Switch-Mode 405 W Class-D Power Amplifier"
 CORE = "Core Loss Prediction Technique Using Machine Learning to Improve Accuracy"
 
-pages["research.html"] = "<h1>Selected Research</h1>" + "".join([
-    group("Graduate Research Assistant – Zhu Power Electronics Research Group @ UT Austin", "Aug 2026 – Present"),
-    project("Active Power Buffer for AI Data Center"),
-    project("V² Constant-On-Time Control for Series-Capacitor Buck Converters"),
-    group("Undergraduate Research Assistant – Energy Conversion and Intelligent Electronics (ECIE) Lab", "Apr 2023 – June 2026"),
-    project(LLC, f"2025 IEEE Energy Conversion Congress and Exposition ({ECCE}), student project demonstration, Philadelphia", "llc.html"),
-    project(CLASSD, f"2024 IEEE International Future Energy Challenge ({IFEC}), University of Texas at Austin", "class-d.html"),
-    project(CORE, f"2023 IEEE PELS – Google – Tesla – Princeton {MAGNET}", "core-loss.html"),
+pages["research.html"] = "<h1>Research</h1>" + "".join([
+    lab("UT Austin", "Graduate Research Assistant · Zhu Power Electronics Research Group", "Aug 2026 – Present"),
+    ongoing("Active Power Buffer for AI Data Center", "V² Constant-On-Time Control for Series-Capacitor Buck Converters"),
+    lab("Taipei Tech", "Undergraduate Research Assistant · Energy Conversion and Intelligent Electronics (ECIE) Lab", "Apr 2023 – June 2026"),
+    card(LLC, f"IEEE {ECCE} 2025 student project demonstration · Philadelphia", "llc.html", "llc5.jpg"),
+    card(CLASSD, f"IEEE {IFEC} 2024 · University of Texas at Austin", "class-d.html", "class-d13.jpg"),
+    card(CORE, f"2023 IEEE PELS – Google – Tesla – Princeton {MAGNET}", "core-loss.html", "core-loss1.jpg", "cover"),
 ])
 
 # Project pages (ported from the old Google Sites)
