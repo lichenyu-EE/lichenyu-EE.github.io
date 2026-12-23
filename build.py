@@ -84,7 +84,7 @@ def honors(rows):
 
 pages["education.html"] = "".join([
     "<h1>Education</h1>",
-    school("school1.png", "Ph.D. in Electrical and Computer Engineering", "The University of Texas at Austin", "2026 – 2031 (expected)"),
+    school("school1.png", "Ph.D. Student in Electrical and Computer Engineering", "The University of Texas at Austin", "2026 – 2031 (expected)"),
     school("school2.png", "B.S. in Electrical Engineering", "National Taipei University of Technology", "2021 – 2025"),
     "<h2>Honors</h2>",
     honors([
