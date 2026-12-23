@@ -27,16 +27,26 @@ def entry(when, title, sub="", items=()):
     return (f'<div class="entry"><div class="when">{when}</div><div><h3>{title}</h3>'
             + (f'<p class="sub">{sub}</p>' if sub else "") + (f"<ul>{li}</ul>" if li else "") + "</div></div>")
 
+info = [("Location", "Austin, TX", None), ("Email", EMAIL, LINKS[0][1]),
+        ("LinkedIn", "LinkedIn", LINKS[1][1]), ("GitHub", "GitHub", LINKS[2][1])]
+PROFILE = '<ul class="profile">' + "".join(
+    "<li>" + (f'<a href="{u}">{ICONS[k]}<span>{t}</span></a>' if u else f"{ICONS[k]}<span>{t}</span>") + "</li>"
+    for k, t, u in info) + "</ul>"
+
 pages = {}
 pages["index.html"] = f"""
-<h2>About Me</h2>
+<h1>Li-Chen Yu</h1>
+<p class="lead">Ph.D. student in Electrical and Computer Engineering, The University of Texas at Austin</p>
+<div class="about">
+<figure class="wide"><img src="photo.jpg" alt="Li-Chen Yu by a lake with Mount Fuji behind">{PROFILE}</figure>
 <p>Hello! I'm Li-Chen Yu, a first-year ECE Ph.D. student at the <a href="https://www.utexas.edu/">University of Texas at Austin</a>,
 advised by {ADVISOR}. I received my B.S. degree in Electrical Engineering from National Taipei University of Technology in 2025,
 advised by <a href="https://ee.ntut.edu.tw/p/404-1013-128620.php?Lang=en">Prof. Yu-Chen Liu</a>.</p>
 <p>I am currently working on 12 V-to-1 V point-of-load converter and active power buffering design for data center power delivery.</p>
-<p>If you have research opportunities or any ideas to discuss, feel free to reach out! Thanks for visiting!</p>"""
+<p>If you have research opportunities or any ideas to discuss, feel free to reach out! Thanks for visiting!</p>
+</div>"""
 
-pages["research.html"] = "<h2>Research Experience</h2>" + "".join([
+pages["research.html"] = "<h1>Research Experience</h1>" + "".join([
     entry("2026 – Present", "Power delivery for data centers", "UT Austin",
           ["12 V-to-1 V point-of-load converter design", "Active power buffering design"]),
     entry("2023 – 2026", "2 kW 1 MHz 48–6 V 333 A LLC resonant converter for data center applications",
@@ -51,7 +61,7 @@ pages["research.html"] = "<h2>Research Experience</h2>" + "".join([
           ["Neural-network core-loss model with Optuna tuning and transfer learning for limited data"]),
 ])
 
-pages["publications.html"] = """<h2>Publications</h2><h3>Journal</h3>
+pages["publications.html"] = """<h1>Publications</h1><h2>Journal</h2>
 <p>“MagNet Challenge for Data-Driven Power Magnetics Modeling,” <em>IEEE Open Journal of Power Electronics</em>, 2024.
 <a href="https://ieeexplore.ieee.org/document/10699398">[Link]</a></p>"""
 
@@ -64,7 +74,7 @@ def honors(rows):
         f'<li><span class="when">{y}</span><span><b>{t}</b>, {d}</span></li>' for y, t, d in rows) + "</ul>"
 
 pages["education.html"] = "".join([
-    "<h2>Education</h2>",
+    "<h1>Education</h1>",
     school("school1.png", "Ph.D. in Electrical and Computer Engineering", "The University of Texas at Austin", "2026 – 2031 (expected)"),
     school("school2.png", "B.S. in Electrical Engineering", "National Taipei University of Technology", "2021 – 2025"),
     "<h2>Honors</h2>",
@@ -82,17 +92,16 @@ def gallery(nums, alt):
     return '<div class="gallery">' + "".join(
         f'<a href="img/activities{i}.jpg"><img src="img/activities{i}.jpg" alt="{alt}" loading="lazy"></a>' for i in nums) + "</div>"
 
-pages["activities.html"] = ("<h2>Activities</h2><h3>Volunteer</h3>"
+pages["activities.html"] = ("<h1>Activities</h1><h2>Volunteer</h2>"
     '<p><a href="https://energychallenge.weebly.com/ifec-2025.html">2025 IEEE International Future Energy Challenge (IFEC)</a>, Taiwan. '
     'Team from KU Leuven, Belgium. <a href="https://www.youtube.com/watch?v=5abdtSbI_Eg&t=49s">Video</a></p>'
-    + gallery(range(1, 6), "IFEC 2025") + "<h3>President, NTUT Cycling Club</h3>" + gallery(range(6, 10), "NTUT Cycling Club"))
+    + gallery(range(1, 6), "IFEC 2025") + "<h2>President, NTUT Cycling Club</h2>" + gallery(range(6, 10), "NTUT Cycling Club"))
 
 for name, body in pages.items():
     title = dict(NAV)[name]
     cur = ' aria-current="page"'
     nav = "".join(f'<a href="{h}"{cur if h == name else ""}>{t}</a>' for h, t in NAV)
-    labels = {"Email": EMAIL}
-    links = "".join(f'<li><a href="{u}">{ICONS[t]}<span>{labels.get(t, t)}</span></a></li>' for t, u in LINKS)
+    links = "".join(f'<a href="{u}">{ICONS[t]}<span>{t}</span></a>' for t, u in LINKS)
     Path(name).write_text(f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -104,21 +113,11 @@ for name, body in pages.items():
 <script>try{{var t=localStorage.theme;if(t)document.documentElement.dataset.theme=t}}catch(e){{}}</script>
 </head>
 <body>
-<header><nav><a class="brand" href="index.html">Li-Chen Yu</a>{nav}<button id="theme" aria-label="Toggle dark mode">☾</button></nav></header>
-<div class="page">
-<aside>
-<img class="avatar" src="avatar.jpg" alt="Portrait of Li-Chen Yu">
-<div>
-<p class="name">Li-Chen Yu</p>
-<p class="role">Ph.D. Student,<br>UT Austin ECE</p>
-<ul class="links"><li>{ICONS["Location"]}<span>Austin, TX</span></li>{links}</ul>
-</div>
-</aside>
+<header><nav>{nav}<button id="theme" aria-label="Toggle dark mode">☾</button></nav></header>
 <main>
 {body}
 </main>
-</div>
-<footer><p>© Li-Chen Yu</p></footer>
+<footer>{"" if name == "index.html" else chr(60) + "p class=links>" + links + "</p>"}<p>© Li-Chen Yu</p></footer>
 <script>
 document.getElementById('theme').onclick=function(){{
   var r=document.documentElement, d=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;
