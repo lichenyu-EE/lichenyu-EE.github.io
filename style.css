@@ -92,3 +92,6 @@ h1 + .lab { margin-top:20px; }
 /* UT Austin block in light orange (the first block on Research) */
 h1 + .lab { background:#fdf1e7; border-left-color:#e08a45; }
 h1 + .lab + .ongoing .tag { background:#fdf1e7; color:#a85312; }
+/* the two pictures on the core-loss page are a bit larger than the other galleries */
+.figs:has(img[src^="img/core-loss"]) { grid-template-columns:repeat(2,minmax(0,320px)); }
+@media (max-width:600px) { .figs:has(img[src^="img/core-loss"]) { grid-template-columns:1fr; } }
