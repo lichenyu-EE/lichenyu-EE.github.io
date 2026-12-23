@@ -44,6 +44,13 @@ advised by {ADVISOR}. I received my B.S. degree in Electrical Engineering from N
 advised by <a href="https://ee.ntut.edu.tw/p/404-1013-128620.php?Lang=en">Prof. Yu-Chen Liu</a>.</p>
 <p>I am currently working on 12 V-to-1 V point-of-load converter and active power buffering design for data center power delivery.</p>
 <p>If you have research opportunities or any ideas to discuss, feel free to reach out! Thanks for visiting!</p>
+<h2>Research Interests</h2>
+<ul>
+<li>Power delivery for AI data centers</li>
+<li>Point-of-load converters and active power buffering</li>
+<li>High-frequency resonant converters and planar magnetics</li>
+<li>Machine learning for power electronics</li>
+</ul>
 </div>"""
 
 pages["research.html"] = "<h1>Research Experience</h1>" + "".join([
@@ -110,20 +117,13 @@ for name, body in pages.items():
 <title>{"Li-Chen Yu" if name == "index.html" else title + " · Li-Chen Yu"}</title>
 <meta name="description" content="Li-Chen Yu, Ph.D. student in power electronics at UT Austin">
 <link rel="stylesheet" href="style.css">
-<script>try{{var t=localStorage.theme;if(t)document.documentElement.dataset.theme=t}}catch(e){{}}</script>
 </head>
 <body>
-<header><nav>{nav}<button id="theme" aria-label="Toggle dark mode">☾</button></nav></header>
+<header><nav>{nav}</nav></header>
 <main>
 {body}
 </main>
 <footer>{"" if name == "index.html" else chr(60) + "p class=links>" + links + "</p>"}<p>© Li-Chen Yu</p></footer>
-<script>
-document.getElementById('theme').onclick=function(){{
-  var r=document.documentElement, d=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;
-  r.dataset.theme=d?'light':'dark'; try{{localStorage.theme=r.dataset.theme}}catch(e){{}}
-}};
-</script>
 </body>
 </html>
 """, encoding="utf-8")
