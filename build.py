@@ -79,7 +79,7 @@ CORE = "Core Loss Prediction Technique Using Machine Learning"
 IFEC_SPEC = ('<div class="spec"><p><b>Specifications</b></p><ul>'
     '<li>Power Input: 48 V from a specified dc supply</li>'
     '<li>Power output: 135 W per channel, 3 channels</li>'
-    '<li>Judgment criteria will emphasize audio quality, distortion metrics, and frequency response, efficiency, weight, and power density.</li>'
+    '<li>Judgment criteria will emphasize audio quality, distortion metrics, frequency response, efficiency, weight, and power density.</li>'
     '</ul></div>')
 
 pages["research.html"] = "<h1>Research</h1>" + "".join([
