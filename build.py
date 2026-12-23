@@ -84,7 +84,7 @@ def honors(rows):
 
 pages["education.html"] = "".join([
     "<h1>Education</h1>",
-    school("school1.png", "Ph.D. Student in Electrical and Computer Engineering", "The University of Texas at Austin", "2026 – 2031 (expected)"),
+    school("school1.png", "Ph.D. in Electrical and Computer Engineering", "The University of Texas at Austin", "2026 – 2031 (expected)"),
     school("school2.png", "B.S. in Electrical Engineering", "National Taipei University of Technology", "2021 – 2025"),
     "<h2>Honors</h2>",
     honors([
@@ -104,7 +104,7 @@ def gallery(nums, alt):
 pages["activities.html"] = ("<h1>Activities</h1><h2>Volunteer</h2>"
     '<p><a href="https://energychallenge.weebly.com/ifec-2025.html">2025 IEEE International Future Energy Challenge (IFEC)</a>, Taiwan. '
     'Team from KU Leuven, Belgium. <a href="https://www.youtube.com/watch?v=5abdtSbI_Eg&t=49s">Video</a></p>'
-    + gallery(range(1, 6), "IFEC 2025") + "<h2>President, NTUT Cycling Club</h2>" + gallery(range(6, 10), "NTUT Cycling Club"))
+    + gallery([1, 2, 4], "IFEC 2025"))
 
 for name, body in pages.items():
     title = dict(NAV)[name]
