@@ -74,7 +74,7 @@ IFEC = '<a href="https://energychallenge.weebly.com/ifec-2024.html">IFEC</a>'
 MAGNET = '<a href="https://www.princeton.edu/~minjie/magnet.html">MagNet Challenge</a>'
 LLC = "2 kW 1 MHz 48-6 V 333 A LLC Resonant Converter for Data Center Application"
 CLASSD = "Stereo Switch-Mode 405 W Class-D Power Amplifier"
-CORE = "Core Loss Prediction Technique Using Machine Learning to Improve Accuracy"
+CORE = "Core Loss Prediction Technique Using Machine Learning"
 
 IFEC_SPEC = ('<div class="spec"><p><b>Topic: Stereo Switch-mode Audio Power Amplifier</b><br>Preliminary Specifications:</p><ul>'
     '<li>Power Input: 48 V from a specified dc supply</li>'
