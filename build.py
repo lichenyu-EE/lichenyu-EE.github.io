@@ -102,10 +102,10 @@ pages["class-d.html"] = (BACK + f"<h1>{CLASSD}</h1>"
     + "<h2>Circuit Gallery (digital version)</h2>"
     + figs("class-d", [(2, "135 W bridge-tied-load module"), 
                        (4, "FPGA control board"), (5, "405 W power stage"), (6, "Audio processing circuit"),
-                       (7, "Microcontroller panel circuit")])
+                       (7, "Microcontroller panel circuit"), (13, "Digital version")])
     + "<h2>Circuit Gallery (analog version)</h2>"
     + figs("class-d", [(8, "405 W power stage"), (9, "48 V to ±36 V module"), 
-                       (13, "Digital version"), (14, "Analog version")])
+                       (14, "Analog version")])
     + "<h2>Final Competition at UT Austin</h2>" + figs("class-d", [(i, "") for i in (15, 17, 18, 20)]))
 
 pages["core-loss.html"] = (BACK + f"<h1>{CORE}</h1>"
