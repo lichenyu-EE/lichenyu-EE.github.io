@@ -67,9 +67,7 @@ pages["education.html"] = "".join([
     entry("2025", "Student Project Demonstration", "IEEE Energy Conversion Congress and Exposition (ECCE)"),
     entry("2024", "3rd Place", "IEEE International Future Energy Challenge"),
     entry("2024", "Academic Excellence Award", "Scholarship for the top 7% of students in the EE department"),
-    entry("2023", "Honorable Participant", "IEEE PELS MagNet Challenge"),
-    "<h2>Skills</h2><p><b>Design and simulation:</b> Altium Designer, PLECS, SIMPLIS, LTspice, PSIM, ADS, Cadence Virtuoso<br>"
-    "<b>Programming:</b> Python, MATLAB/Simulink, TI C2000</p>",
+    entry("2023", "Honorable Participant", "IEEE PELS MagNet Challenge")
 ])
 
 
