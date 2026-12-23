@@ -71,7 +71,7 @@ pages["research.html"] = "<h1>Research Experience</h1>" + "".join([
 ])
 
 pages["publications.html"] = """<h1>Publications</h1><h2>Journal</h2>
-<p>“MagNet Challenge for Data-Driven Power Magnetics Modeling,” <em>IEEE Open Journal of Power Electronics</em>, 2024.
+<p class="pub">“MagNet Challenge for Data-Driven Power Magnetics Modeling,” <em>IEEE Open Journal of Power Electronics</em>, 2024.
 <a href="https://ieeexplore.ieee.org/document/10699398">[Link]</a></p>"""
 
 def school(logo, degree, name, when):

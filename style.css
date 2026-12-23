@@ -37,9 +37,10 @@ figure.wide img { aspect-ratio:4/3; }
 .profile a:hover { color:var(--link); }
 .profile svg { width:16px; height:16px; flex:none; }
 .school { display:flex; align-items:center; gap:14px; margin:14px 0; }
-.school img { width:30px; height:30px; object-fit:contain; flex:none; background:#fff; border-radius:6px; padding:2px; }
+.school img { width:40px; height:40px; object-fit:contain; flex:none; background:#fff; border-radius:6px; padding:2px; }
 .honors { list-style:none; padding:0; margin:0; }
 .honors li { display:grid; grid-template-columns:48px 1fr; gap:12px; margin:6px 0; line-height:1.5; }
 .about h2 { overflow:hidden; }
 .about ul { overflow:hidden; }
 main { padding-bottom:48px; }
+@media (min-width:760px) { .pub { font-size:14px; white-space:nowrap; } }
