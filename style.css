@@ -95,6 +95,6 @@ h1 + .lab + .ongoing .tag { background:#fdf1e7; color:#a85312; }
 /* the two pictures on the core-loss page are a bit larger than the other galleries */
 .figs:has(img[src^="img/core-loss"]) { grid-template-columns:repeat(2,minmax(0,320px)); }
 @media (max-width:600px) { .figs:has(img[src^="img/core-loss"]) { grid-template-columns:1fr; } }
-.spec { font-size:13px; margin-top:8px; }
+.spec { font-size:14px; margin-top:10px; padding-top:8px; border-top:1px solid var(--line); }
 .spec p { margin:0; }
-.spec ul { margin:4px 0 0; padding-left:18px; }
+.spec ul { margin:4px 0 0; padding-left:18px; line-height:1.5; }

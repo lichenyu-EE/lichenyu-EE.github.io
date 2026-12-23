@@ -76,10 +76,11 @@ LLC = "2 kW 1 MHz 48-6 V 333 A LLC Resonant Converter for Data Center Applicatio
 CLASSD = "Stereo Switch-Mode 405 W Class-D Power Amplifier"
 CORE = "Core Loss Prediction Technique Using Machine Learning"
 
-IFEC_SPEC = ('<br>Specifications:</p><ul>'
+IFEC_SPEC = ('<div class="spec"><p><b>Specifications</b></p><ul>'
     '<li>Power Input: 48 V from a specified dc supply</li>'
     '<li>Power output: 135 W per channel, 3 channels</li>'
-    '<li>Judgment criteria will emphasize audio quality, distortion metrics, and frequency response, efficiency, weight, and power density.')
+    '<li>Judgment criteria will emphasize audio quality, distortion metrics, and frequency response, efficiency, weight, and power density.</li>'
+    '</ul></div>')
 
 pages["research.html"] = "<h1>Research</h1>" + "".join([
     lab("University of Texas at Austin", "Graduate Research Assistant · Zhu Power Electronics Research Group", "Aug 2026 – Present"),
