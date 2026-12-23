@@ -175,6 +175,7 @@ for name, body in pages.items():
 <main>
 {body}
 </main>
+<script data-goatcounter="https://lichenyu.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
 """, encoding="utf-8")
