@@ -75,7 +75,7 @@ h1:has(+ .lead) { font-size:1.65rem; margin-bottom:6px; padding-bottom:0; border
 h1:has(+ .lab) { margin-bottom:0; }
 h1 + .lab { margin-top:16px; }
 .lab h2 { font-size:1rem; margin:0; padding:0; border:0; }
-.lab p { font-size:1rem; font-family:Georgia,"Times New Roman",serif; }
+.lab p { font-size:.88rem; font-family:Georgia,"Times New Roman",serif; }
 /* date sits beside the school name, so the lab line can use the full width */
 .lab { display:grid; grid-template-columns:1fr auto; align-items:baseline; column-gap:16px; row-gap:0; }
 .lab > div { display:contents; }
