@@ -106,7 +106,7 @@ pages["class-d.html"] = (BACK + f"<h1>{CLASSD}</h1>"
     + "<h2>Circuit Gallery (analog version)</h2>"
     + figs("class-d", [(8, "405 W power stage"), (9, "48 V to ±36 V module"), 
                        (14, "Analog version")])
-    + "<h2>Final Competition at UT Austin</h2>" + figs("class-d", [(i, "") for i in (15, 17, 18, 20)]))
+    + "<h2>Final Competition at UT Austin</h2>" + figs("class-d", [(i, "") for i in (15, 17, 20)]))
 
 pages["core-loss.html"] = (BACK + f"<h1>{CORE}</h1>"
     '<p><a href="https://drive.google.com/file/d/1ff1rMboUlhCCMiGYKHPicsbRdlIGfAzt/view">NTUT MagNet report (PDF)</a></p>'
