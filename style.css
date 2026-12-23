@@ -29,9 +29,11 @@ footer { margin-top:56px; padding-top:18px; padding-bottom:30px; border-top:1px 
   figure { float:none; margin:0 auto 20px; }
   .entry { grid-template-columns:1fr; gap:2px; }
 }
-.zh { font-size:.75em; margin-left:8px; }
 figure.wide { width:300px; }
 figure.wide img { aspect-ratio:4/3; }
 .gallery { display:grid; grid-template-columns:repeat(auto-fill,minmax(180px,1fr)); gap:10px; margin:14px 0; }
 .gallery img { width:100%; aspect-ratio:4/3; object-fit:cover; border-radius:6px; display:block; }
 @media (max-width:600px) { figure.wide { width:100%; } }
+.links { display:flex; flex-wrap:wrap; gap:8px 22px; }
+.links a { display:inline-flex; align-items:center; gap:6px; text-decoration:none; }
+.links svg { width:18px; height:18px; }
