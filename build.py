@@ -61,9 +61,9 @@ def lab(name, role, when):
     return (f'<div class="lab"><div><h2>{name}</h2><p class="sub">{role}</p></div>'
             f'<span class="when">{when}</span></div>')
 
-def card(title, venue, page, img, fit="contain"):
+def card(title, venue, page, img, fit="contain", extra=""):
     return (f'<article class="card"><a class="thumb" href="{page}"><img class="{fit}" src="img/{img}" alt="{title}" loading="lazy"></a>'
-            f'<div><h3>{title}</h3><p class="sub">{venue}</p><p class="more"><a href="{page}">[Link]</a></p></div></article>')
+            f'<div><h3>{title}</h3><p class="sub">{venue}</p>{extra}<p class="more"><a href="{page}">[Link]</a></p></div></article>')
 
 def ongoing(*titles):
     return '<div class="ongoing">' + "".join(
@@ -76,12 +76,19 @@ LLC = "2 kW 1 MHz 48-6 V 333 A LLC Resonant Converter for Data Center Applicatio
 CLASSD = "Stereo Switch-Mode 405 W Class-D Power Amplifier"
 CORE = "Core Loss Prediction Technique Using Machine Learning to Improve Accuracy"
 
+IFEC_SPEC = ('<div class="spec"><p><b>Topic: Stereo Switch-mode Audio Power Amplifier</b><br>Preliminary Specifications:</p><ul>'
+    '<li>Power Input: 48 V from a specified dc supply</li>'
+    '<li>Power output: 135 W per channel, 3 channels</li>'
+    '<li>Audio Input: Balanced analog from WAV files</li>'
+    '<li>Judgment criteria will emphasize audio quality, distortion metrics, and frequency response. '
+    'Efficiency, weight, and power density will also be scored.</li></ul></div>')
+
 pages["research.html"] = "<h1>Research</h1>" + "".join([
     lab("University of Texas at Austin", "Graduate Research Assistant · Zhu Power Electronics Research Group", "Aug 2026 – Present"),
     ongoing("Active Power Buffer for AI Data Center", "V² Constant-On-Time Control for Series-Capacitor Buck Converters"),
     lab("National Taipei University of Technology", "Undergraduate Research Assistant · Energy Conversion and Intelligent Electronics Lab", "Apr 2023 – June 2026"),
     card(LLC, f"IEEE {ECCE} 2025 student project demonstration · Philadelphia", "llc.html", "llc5.jpg"),
-    card(CLASSD, f"IEEE {IFEC} 2024 · University of Texas at Austin", "class-d.html", "class-d13.jpg"),
+    card(CLASSD, f"IEEE {IFEC} 2024 · University of Texas at Austin", "class-d.html", "class-d13.jpg", extra=IFEC_SPEC),
     card(CORE, f"2023 IEEE PELS – Google – Tesla – Princeton {MAGNET}", "core-loss.html", "core-loss1.jpg", "cover"),
 ])
 
