@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research · Li-Chen Yu</title>
+<meta name="description" content="Li-Chen Yu, Ph.D. student in power electronics at UT Austin">
+<link rel="stylesheet" href="style.css">
+<script>try{var t=localStorage.theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<header><nav><a href="index.html">About</a><a href="research.html" aria-current="page">Research</a><a href="publications.html">Publications</a><a href="experience.html">Experience</a><a href="activities.html">Activities</a><button id="theme" aria-label="Toggle dark mode">☾</button></nav></header>
+<main>
+<h1>Research Experience</h1><div class="entry"><div class="when">2026 – Present</div><div><h3>Power delivery for data centers</h3><p class="sub">UT Austin</p><ul><li>12 V-to-1 V point-of-load converter design</li><li>Active power buffering design</li></ul></div></div><div class="entry"><div class="when">2023 – 2026</div><div><h3>2 kW 1 MHz 48–6 V 333 A LLC resonant converter for data center applications</h3><p class="sub">ECIE Lab, Taipei Tech · <a href="https://www.ieee-ecce.org/2025/student-project-demonstrations/">IEEE ECCE 2025</a> student project demonstration, Philadelphia</p><ul><li>Led converter design: ZVS modeling, loss analysis and planar magnetics layout</li><li>Industry project supported by Monolithic Power Systems</li></ul></div></div><div class="entry"><div class="when">2024</div><div><h3>Stereo switch-mode 405 W class-D power amplifier</h3><p class="sub"><a href="https://energychallenge.weebly.com/ifec-2024.html">IEEE International Future Energy Challenge 2024</a>, UT Austin</p><ul><li>135 W bridge-tied-load stage on a 6-layer PCB with 95% peak efficiency</li><li>3rd place at the international final</li></ul></div></div><div class="entry"><div class="when">2023</div><div><h3>Core-loss prediction using machine learning</h3><p class="sub"><a href="https://www.princeton.edu/~minjie/magnet.html">IEEE PELS–Google–Tesla–Princeton MagNet Challenge</a></p><ul><li>Neural-network core-loss model with Optuna tuning and transfer learning for limited data</li></ul></div></div>
+</main>
+<footer><p><a href="mailto:ly6488@utexas.edu">Email</a> · <a href="https://www.linkedin.com/in/li-chen-yu-269214268/">LinkedIn</a> · <a href="https://github.com/lichenyu-EE">GitHub</a></p><p>© Li-Chen Yu</p></footer>
+<script>
+document.getElementById('theme').onclick=function(){
+  var r=document.documentElement, d=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;
+  r.dataset.theme=d?'light':'dark'; try{localStorage.theme=r.dataset.theme}catch(e){}
+};
+</script>
+</body>
+</html>
