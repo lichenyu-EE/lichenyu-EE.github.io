@@ -72,6 +72,14 @@ main { padding-bottom:48px; }
 h1, h2 { font-size:1.4rem; margin:36px 0 14px; padding-bottom:6px; border-bottom:1px solid var(--line); line-height:1.3; }
 h1 + h2 { font-size:1.1rem; margin-top:0; border-bottom:0; padding-bottom:0; color:var(--muted); }
 h1:has(+ .lead) { font-size:1.65rem; margin-bottom:6px; padding-bottom:0; border-bottom:0; }
-h1:has(+ .lab) { border-bottom:0; margin-bottom:0; }
+h1:has(+ .lab) { margin-bottom:0; }
 h1 + .lab { margin-top:16px; }
-.lab h2 { font-size:1.15rem; margin:0; padding:0; border:0; }
+.lab h2 { font-size:1rem; margin:0; padding:0; border:0; }
+.lab p { font-size:1rem; font-family:Georgia,"Times New Roman",serif; }
+/* date sits beside the school name, so the lab line can use the full width */
+.lab { display:grid; grid-template-columns:1fr auto; align-items:baseline; column-gap:16px; row-gap:0; }
+.lab > div { display:contents; }
+.lab h2 { grid-area:1 / 1; }
+.lab .when { grid-area:1 / 2; }
+.lab p { grid-area:2 / 1 / 3 / 3; }
+@media (max-width:600px) { .lab { grid-template-columns:1fr; } .lab .when { grid-area:3 / 1; } .lab p { grid-area:2 / 1; } }
