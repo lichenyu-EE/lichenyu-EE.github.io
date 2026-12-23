@@ -44,3 +44,5 @@ figure.wide img { aspect-ratio:4/3; }
 .about ul { overflow:hidden; }
 main { padding-bottom:48px; }
 @media (min-width:760px) { .pub { font-size:14px; white-space:nowrap; } }
+.degree { margin:0; font-family:"Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif; font-size:1.05rem; line-height:1.4; }
+.school .sub { font-size:13px; }
