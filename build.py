@@ -77,9 +77,9 @@ CLASSD = "Stereo Switch-Mode 405 W Class-D Power Amplifier"
 CORE = "Core Loss Prediction Technique Using Machine Learning to Improve Accuracy"
 
 pages["research.html"] = "<h1>Research</h1>" + "".join([
-    lab("UT Austin", "Graduate Research Assistant · Zhu Power Electronics Research Group", "Aug 2026 – Present"),
+    lab("University of Texas at Austin", "Graduate Research Assistant · Zhu Power Electronics Research Group", "Aug 2026 – Present"),
     ongoing("Active Power Buffer for AI Data Center", "V² Constant-On-Time Control for Series-Capacitor Buck Converters"),
-    lab("Taipei Tech", "Undergraduate Research Assistant · Energy Conversion and Intelligent Electronics (ECIE) Lab", "Apr 2023 – June 2026"),
+    lab("National Taipei University of Technology", "Undergraduate Research Assistant · Energy Conversion and Intelligent Electronics Lab", "Apr 2023 – June 2026"),
     card(LLC, f"IEEE {ECCE} 2025 student project demonstration · Philadelphia", "llc.html", "llc5.jpg"),
     card(CLASSD, f"IEEE {IFEC} 2024 · University of Texas at Austin", "class-d.html", "class-d13.jpg"),
     card(CORE, f"2023 IEEE PELS – Google – Tesla – Princeton {MAGNET}", "core-loss.html", "core-loss1.jpg", "cover"),
